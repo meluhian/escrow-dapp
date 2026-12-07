@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+gas-report.txt
+.env
+.env.local
+.next/
+out/
+*.log
+.DS_Store
