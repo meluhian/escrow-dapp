@@ -1,0 +1,1 @@
+{"dependencies":{"ethers":"^6.13.0","express":"^4.21.0"},"description":"Read-only REST API over the MilestoneEscrow contract (ethers.js).","license":"MIT","name":"escrow-api","private":true,"scripts":{"start":"node server.js","test":"node --test test/api.test.js"},"version":"0.1.0"}
